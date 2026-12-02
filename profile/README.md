@@ -47,6 +47,6 @@ Brand contact only, no individual name is published on our pages.
 ## Repository layout
 
 - `profile/README.md` — the organisation profile text, also used as the public organisation page.
-- `supubao-tools/README.md` — description of the free tools line, suitable as a repository README.
+- `supubao-tools/README.md` — description of the free tools line. The published copy lives in the [supubao/supubao-tools](https://github.com/supubao/supubao-tools) repository.
 - `brand/entity-card.md` — the single source of truth for the nine product lines and the four disambiguation notes. Every site's `llms.txt` is generated from this card.
 - `brand/geo-questions.md` — the monthly re-test question set used to check whether AI assistants describe the brand correctly.
